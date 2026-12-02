@@ -30,3 +30,13 @@ test('keeps the contact call to action outside the paragraph copy', () => {
   expect(contactLink).toHaveAttribute('href', '/contact');
   expect(container.querySelector('p .privacy-contact-link')).not.toBeInTheDocument();
 });
+
+test('discloses Car Explorer ads, consent and purchase processing', () => {
+  renderPrivacyPolicy();
+
+  expect(screen.queryByText(/do not currently show advertising/i)).not.toBeInTheDocument();
+  expect(screen.getByText(/Google AdMob/i)).toBeInTheDocument();
+  expect(screen.getByText(/RevenueCat processes/i)).toBeInTheDocument();
+  expect(screen.getByText(/Privacy options/i)).toBeInTheDocument();
+  expect(screen.getByText(/aged 13 and older/i)).toBeInTheDocument();
+});

@@ -19,7 +19,7 @@ const PrivacyPolicy = () => {
     <div className="privacy-container">
       <h1>Privacy Policy</h1>
       <p>
-        <strong>Last updated:</strong> 2026-10-25
+        <strong>Last updated:</strong> 2026-12-01
       </p>
       <p>
         This Privacy Policy applies to apps and related services published by <strong>Adateo Rafał Ciesielski</strong>,
@@ -81,10 +81,24 @@ const PrivacyPolicy = () => {
         analytics and visit counting, and EmailJS for contact form delivery. Data may also be shared if required by law
         or to protect users, the apps, or the developer.
       </p>
-      <p>
-        The apps and website do not currently show advertising. If advertising is added, this policy will be updated
-        before it is introduced.
-      </p>
+      <h3>Car Explorer: advertising and purchases</h3>
+      <ul>
+        <li>
+          <strong>Ads:</strong> Car Explorer shows banner ads served by Google AdMob. To serve and measure ads, Google
+          receives your device&apos;s advertising ID, IP address, and device and diagnostic data. Ads are limited to
+          content rated for general audiences (G).
+        </li>
+        <li>
+          <strong>Consent:</strong> in the EEA and UK, Car Explorer asks for your consent with Google&apos;s consent
+          message (IAB TCF) before ads are requested. You can change or withdraw it in the app under Settings &rarr;
+          Privacy options, which is shown where consent is required.
+        </li>
+        <li>
+          <strong>Remove ads purchase:</strong> the purchase is made through Google Play Billing. RevenueCat processes,
+          on our behalf, an anonymous app user ID and purchase information to verify and restore your purchase. We do
+          not receive or store your payment card details.
+        </li>
+      </ul>
 
       <h2>5. Security</h2>
       <p>
@@ -110,6 +124,7 @@ const PrivacyPolicy = () => {
         children&apos;s data or serve behavioral advertising based on children&apos;s activity. Parents or guardians can
         contact us to ask about data access, correction, or deletion.
       </p>
+      <p>Car Explorer is intended for users aged 13 and older.</p>
 
       <h2>8. Changes</h2>
       <p>
