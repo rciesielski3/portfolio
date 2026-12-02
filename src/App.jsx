@@ -20,12 +20,7 @@ const App = () => {
   return (
     <DataProvider>
       <LanguageProvider>
-        <Router
-          future={{
-            v7_relativeSplatPath: true,
-            v7_startTransition: true,
-          }}
-        >
+        <Router>
           <div className="app-layout">
             <NavBar />
             <div className="app-main">
