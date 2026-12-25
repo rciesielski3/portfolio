@@ -49,8 +49,19 @@ test('discloses the Slide Builder facts', () => {
   expect(screen.getByText(/Suitable for ages 6 and up/i)).toBeInTheDocument();
   expect(screen.getByText(/Google may also save them/i)).toBeInTheDocument();
   expect(screen.getByText(/sends us no player data/i)).toBeInTheDocument();
-  expect(screen.getByText(/Nothing is for sale in the current version/i)).toBeInTheDocument();
-  expect(screen.getByText(/clears stars, bests and earned rewards/i)).toBeInTheDocument();
+  expect(screen.getByText(/sells optional key packs/i)).toBeInTheDocument();
+  expect(
+    screen.getByText(/year of birth, which is checked on the device and is not stored or sent/i),
+  ).toBeInTheDocument();
+  expect(screen.getByText(/Payments, prices and refunds are handled by Google Play/i)).toBeInTheDocument();
+  expect(screen.getByText(/things unlocked with a key are stored on the device/i)).toBeInTheDocument();
+  expect(screen.getByText(/its key comes back/i)).toBeInTheDocument();
+  expect(
+    screen.getByText(/may send Google diagnostic data about how it works. We do not receive it/i),
+  ).toBeInTheDocument();
+  expect(screen.getByText(/no accounts, ads, analytics of our own or tracking/i)).toBeInTheDocument();
+  expect(screen.queryByText(/works under Google/i)).not.toBeInTheDocument();
+  expect(screen.queryByText(/nothing is for sale/i)).not.toBeInTheDocument();
   expect(screen.getByText(/used only to reply to the message/i)).toBeInTheDocument();
 });
 
@@ -60,7 +71,6 @@ test('general statements do not contradict the Slide Builder section', () => {
   expect(screen.getByText(/Slide Builder sends us no diagnostics or usage events/i)).toBeInTheDocument();
   expect(screen.getByText(/keeps a copy in its email history/i)).toBeInTheDocument();
   expect(screen.queryByText(/necessary records/i)).not.toBeInTheDocument();
-  expect(screen.queryByText(/key packs/i)).not.toBeInTheDocument();
 });
 
 // The static page is what direct visits get; it must say the same as the React page.
