@@ -108,23 +108,28 @@ const PrivacyPolicy = () => {
           <strong>Publisher:</strong> Adateo Rafał Ciesielski. Suitable for ages 6 and up.
         </li>
         <li>
-          <strong>Data on the device:</strong> progress, scores and settings are stored on the device. We cannot access
-          them. If Android backup is on, Google may also save them to the user&apos;s Google account.
+          <strong>Data on the device:</strong> progress, scores, settings, owned packs and things unlocked with a key
+          are stored on the device. We cannot access them. If Android backup is on, Google may also save them to the
+          user&apos;s Google account.
         </li>
         <li>
           <strong>No tracking:</strong> no accounts, ads, analytics or tracking. The game sends us no player data.
         </li>
         <li>
-          <strong>Purchases:</strong> nothing is for sale in the current version. The app includes the Google Play
-          Billing library for future optional packs.
+          <strong>Purchases:</strong> the For Grown-Ups area sells optional key packs that unlock things in Look.
+          Entering it requires a year of birth, which is checked on the device and is not stored or sent. Payments,
+          prices and refunds are handled by Google Play, and we do not see payment details. The game asks Google Play
+          which packs are owned. The Google Play Billing library works under Google&apos;s rules.
         </li>
         <li>
-          <strong>Reset and removal:</strong> &quot;Reset progress&quot; clears stars, bests and earned rewards;
-          language and purchases stay. Uninstalling removes all data from the device.
+          <strong>Reset and removal:</strong> &quot;Reset progress&quot; clears stars, bests and earned rewards. The
+          language, purchases and things unlocked with a key stay. If such a thing was also earned by a level, it
+          disappears and its key comes back. Uninstalling removes all data from the device.
         </li>
         <li>
-          <strong>For Grown-Ups area:</strong> its links open our website in the browser. Contact form data is used only
-          to reply to the message. The website has its own analytics, described under Website analytics in section 2.
+          <strong>Links in the For Grown-Ups area:</strong> they open our website in the browser. Contact form data is
+          used only to reply to the message. The website has its own analytics, described under Website analytics in
+          section 2.
         </li>
       </ul>
 
