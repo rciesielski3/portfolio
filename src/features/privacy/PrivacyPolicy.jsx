@@ -19,7 +19,7 @@ const PrivacyPolicy = () => {
     <div className="privacy-container">
       <h1>Privacy Policy</h1>
       <p>
-        <strong>Last updated:</strong> 2026-12-01
+        <strong>Last updated:</strong> 2026-12-25
       </p>
       <p>
         This Privacy Policy applies to apps and related services published by <strong>Adateo Rafał Ciesielski</strong>,
@@ -34,14 +34,17 @@ const PrivacyPolicy = () => {
       </p>
 
       <h2>2. Information we collect</h2>
-      <p>The apps are designed to collect only data needed to provide and improve the educational experience:</p>
+      <p>
+        The apps are designed to collect only data needed to provide and improve the educational experience. What is
+        collected depends on the app:
+      </p>
       <ul>
         <li>
           <strong>Support data:</strong> name, email address, and message content only when you contact us voluntarily.
         </li>
         <li>
           <strong>Diagnostics:</strong> device model, operating system version, app version, crash logs, and basic usage
-          events used to fix bugs and improve app quality.
+          events used to fix bugs and improve app quality. Slide Builder sends us no diagnostics or usage events.
         </li>
         <li>
           <strong>Learning data:</strong> progress, answers, scores, settings, or preferences when an app needs them for
@@ -64,7 +67,7 @@ const PrivacyPolicy = () => {
       </p>
 
       <h2>3. How we use information</h2>
-      <p>Collected data is used only for these purposes:</p>
+      <p>Collected data is used only for these purposes, depending on the app:</p>
       <ul>
         <li>to provide educational features and remember app settings,</li>
         <li>to respond to support or privacy requests,</li>
@@ -99,6 +102,31 @@ const PrivacyPolicy = () => {
           not receive or store your payment card details.
         </li>
       </ul>
+      <h3>Slide Builder</h3>
+      <ul>
+        <li>
+          <strong>Publisher:</strong> Adateo Rafał Ciesielski. Suitable for ages 6 and up.
+        </li>
+        <li>
+          <strong>Data on the device:</strong> progress, scores and settings are stored on the device. We cannot access
+          them. If Android backup is on, Google may also save them to the user&apos;s Google account.
+        </li>
+        <li>
+          <strong>No tracking:</strong> no accounts, ads, analytics or tracking. The game sends us no player data.
+        </li>
+        <li>
+          <strong>Purchases:</strong> nothing is for sale in the current version. The app includes the Google Play
+          Billing library for future optional packs.
+        </li>
+        <li>
+          <strong>Reset and removal:</strong> &quot;Reset progress&quot; clears stars, bests and earned rewards;
+          language and purchases stay. Uninstalling removes all data from the device.
+        </li>
+        <li>
+          <strong>For Grown-Ups area:</strong> its links open our website in the browser. Contact form data is used only
+          to reply to the message. The website has its own analytics, described under Website analytics in section 2.
+        </li>
+      </ul>
 
       <h2>5. Security</h2>
       <p>
@@ -109,12 +137,13 @@ const PrivacyPolicy = () => {
 
       <h2>6. Retention and deletion</h2>
       <p>
-        Support messages are retained only as long as needed to answer the request and maintain necessary records.
-        Messages sent through the contact form are stored in the developer's email account until they are deleted.
-        Diagnostics and analytics are retained according to the settings of the service provider (Google Firebase).
-        Locally stored learning data and the language preference saved in your browser can be removed by clearing app or
-        browser data, or by uninstalling the app. You may request deletion of personal data by using the contact form in
-        section 9.
+        Support messages, including those sent through the contact form, are used only to reply and are retained only as
+        long as needed to answer the request. Messages sent through the contact form are stored in the developer's email
+        account until they are deleted. EmailJS, which delivers them, also keeps a copy in its email history for a
+        limited period. Where an app or the website collects diagnostics or analytics, they are retained according to
+        the settings of the service provider (Google Firebase). Locally stored learning data and the language preference
+        saved in your browser can be removed by clearing app or browser data, or by uninstalling the app. You may
+        request deletion of personal data by using the contact form in section 9.
       </p>
 
       <h2>7. Children and students</h2>

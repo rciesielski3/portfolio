@@ -1,9 +1,10 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
+import { staticRoutes } from './vite.staticRoutes.js';
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), staticRoutes(['contact'])],
   server: { port: 3000, open: false },
   preview: { port: 3000 },
   build: {

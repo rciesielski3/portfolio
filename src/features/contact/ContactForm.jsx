@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import emailjs from 'emailjs-com';
 import { useLanguage } from '../../context/LanguageContext';
 import { useSEO, generateBreadcrumbSchema } from '../../hooks/useSEO';
@@ -12,6 +13,13 @@ const initialFormData = {
   message: '',
 };
 
+// Only these ids are recognised; the raw query value is never displayed or sent.
+const apps = new Map([
+  ['slide-builder', 'Slide Builder'],
+  ['car-explorer', 'Car Explorer'],
+  ['world-explorer', 'WorldExplorer'],
+]);
+
 const emailPattern = /\S+@\S+\.\S+/;
 
 const getEmailConfig = () => ({
@@ -20,8 +28,9 @@ const getEmailConfig = () => ({
   publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY || import.meta.env.VITE_EMAILJS_USER_ID,
 });
 
-const ContactForm = () => {
-  const [formData, setFormData] = useState(initialFormData);
+const ContactFormView = ({ appName }) => {
+  const emptyForm = { ...initialFormData, title: appName ? `[${appName}] ` : '' };
+  const [formData, setFormData] = useState(emptyForm);
   const { content } = useLanguage();
   const contactContent = content.contact;
   const { form } = contactContent;
@@ -89,6 +98,8 @@ const ContactForm = () => {
 
     const templateParams = {
       ...formData,
+      // The EmailJS template is known to render the message, so the app name travels inside it.
+      message: appName ? `App: ${appName}\n\n${formData.message}` : formData.message,
       from_name: formData.first_name,
       name: formData.first_name,
       subject: formData.title,
@@ -101,7 +112,7 @@ const ContactForm = () => {
       await emailjs.send(serviceID, templateID, templateParams, publicKey);
       setFeedbackType('success');
       setFeedbackMessage(form.success);
-      setFormData(initialFormData);
+      setFormData(emptyForm);
     } catch (error) {
       console.error('EmailJS send failed:', error);
       const errorText = String(error?.text || error?.message || '');
@@ -116,8 +127,8 @@ const ContactForm = () => {
     <div className="contact-page">
       <section className="contact-intro">
         <p className="section-kicker">{contactContent.kicker}</p>
-        <h1>{contactContent.title}</h1>
-        <p>{contactContent.description}</p>
+        <h1>{appName ? `${contactContent.appQuestion} ${appName}` : contactContent.title}</h1>
+        {!appName && <p>{contactContent.description}</p>}
         <SocialLinks className="contact-links" />
       </section>
 
@@ -149,6 +160,14 @@ const ContactForm = () => {
       </form>
     </div>
   );
+};
+
+const ContactForm = () => {
+  const [searchParams] = useSearchParams();
+  const appName = apps.get(searchParams.get('app'));
+
+  // Remount when the app changes so the subject never keeps a stale prefix.
+  return <ContactFormView key={appName ?? ''} appName={appName} />;
 };
 
 export default ContactForm;

@@ -280,6 +280,7 @@ export const portfolioContent = {
     contact: {
       kicker: 'Contact',
       title: "Let's talk quality, automation or product delivery.",
+      appQuestion: 'Question about',
       description:
         'Send a concise note and I will get back with context. For a faster signal, include the product area, stack and what kind of QA support you are looking for.',
       form: {
@@ -676,6 +677,7 @@ export const portfolioContent = {
     contact: {
       kicker: 'Kontakt',
       title: 'Porozmawiajmy o jakości, automatyzacji albo dostarczaniu produktu.',
+      appQuestion: 'Pytanie o grę',
       description:
         'Napisz krótko, a wrócę z konkretnym kontekstem. Najszybciej zadziała informacja o obszarze produktu, stacku i rodzaju wsparcia QA, którego szukasz.',
       form: {
