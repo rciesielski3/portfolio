@@ -56,6 +56,11 @@ test('discloses the Slide Builder facts', () => {
   expect(screen.getByText(/Payments, prices and refunds are handled by Google Play/i)).toBeInTheDocument();
   expect(screen.getByText(/things unlocked with a key are stored on the device/i)).toBeInTheDocument();
   expect(screen.getByText(/its key comes back/i)).toBeInTheDocument();
+  expect(
+    screen.getByText(/may send Google diagnostic data about how it works. We do not receive it/i),
+  ).toBeInTheDocument();
+  expect(screen.getByText(/no accounts, ads, analytics of our own or tracking/i)).toBeInTheDocument();
+  expect(screen.queryByText(/works under Google/i)).not.toBeInTheDocument();
   expect(screen.queryByText(/nothing is for sale/i)).not.toBeInTheDocument();
   expect(screen.getByText(/used only to reply to the message/i)).toBeInTheDocument();
 });
