@@ -27,11 +27,14 @@ const Certifications = () => {
   });
 
   useEffect(() => {
-    certificationCourses.forEach((_, index) => {
+    // The stagger is capped so a growing list never leaves blank space when scrolled quickly.
+    const step = Math.min(30, 700 / certificationCourses.length);
+    const timers = certificationCourses.map((_, index) =>
       setTimeout(() => {
         setVisibleCertifications((prev) => [...prev, index]);
-      }, index * 300);
-    });
+      }, index * step),
+    );
+    return () => timers.forEach(clearTimeout);
   }, [certificationCourses]);
 
   return (
@@ -45,7 +48,7 @@ const Certifications = () => {
         {certificationCourses.map((course, index) => (
           <div
             key={index}
-            className={`transition-opacity duration-1000 ${
+            className={`transition-opacity duration-300 ${
               visibleCertifications.includes(index) ? 'opacity-100' : 'opacity-0'
             }`}
           >
