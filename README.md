@@ -17,6 +17,7 @@ npm start              # or `npm run dev`; Vite dev server on http://localhost:3
 npm test               # Vitest (single run); `npm run test:watch` for watch mode
 npm run verify         # prettier check + eslint + tests (what CI runs)
 npm run build          # production build into ./build
+npm run thumbs         # rebuild certificate thumbnails after adding an image (needs ImageMagick)
 npm run preview        # serve ./build locally on http://localhost:3000
 npm run deploy         # build + publish ./build to the gh-pages branch (manual)
 ```

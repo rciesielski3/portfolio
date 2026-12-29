@@ -3,6 +3,9 @@ import React from 'react';
 
 import Modal from '../../components/Modal';
 
+// Cards show small thumbnails (built by `npm run thumbs`); the preview loads the full image.
+export const thumbnailFor = (image) => (image.endsWith('.webp') ? image.replace('images/', 'images/thumbs/') : image);
+
 const CertificationCard = ({ course }) => {
   const [showModal, setShowModal] = React.useState(false);
 
@@ -11,7 +14,14 @@ const CertificationCard = ({ course }) => {
   return (
     <div className="certification-course-card">
       <div className="course-image-container">
-        <img src={imageUrl} alt={course.title} onClick={() => setShowModal(true)} style={{ cursor: 'pointer' }} />
+        <img
+          src={`${PUBLIC_URL}/${thumbnailFor(course.image)}`}
+          alt={course.title}
+          loading="lazy"
+          decoding="async"
+          onClick={() => setShowModal(true)}
+          style={{ cursor: 'pointer' }}
+        />
       </div>
       <h3 className="course-title">{course.title}</h3>
       {showModal && (
