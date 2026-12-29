@@ -1,15 +1,19 @@
 [
   {
+    "title": "AI Toolkit 3.0 Revolutions - Securitum",
+    "image": "images/ai_toolbox3.webp"
+  },
+  {
     "title": "Native iOS App Testing",
-    "image": "images/nativeTestingiOS.png"
+    "image": "images/nativeTestingiOS.webp"
   },
   {
     "title": "GitHub Copilot for Testers",
-    "image": "images/AI4_Copilot.png"
+    "image": "images/AI4_Copilot.webp"
   },
   {
     "title": "AI Testers",
-    "image": "images/AI_Testers.png"
+    "image": "images/AI_Testers.webp"
   },
   {
     "title": "AI in QA Masterclass - 2 dni",
@@ -17,122 +21,122 @@
   },
   {
     "title": "AI Toolbox Reloaded - Securitum",
-    "image": "images/ai_toolbox2.png"
+    "image": "images/ai_toolbox2.webp"
   },
   {
     "title": "Performance Testing from scratch with K6",
-    "image": "images/performanceK6.png"
+    "image": "images/performanceK6.webp"
   },
   {
     "title": "Dostępność cyfrowa dla testerów",
-    "image": "images/dostepnoscEN.png"
+    "image": "images/dostepnoscEN.webp"
   },
   {
     "title": "Kurs AI - Przyszłość zaczyna sie dziś",
-    "image": "images/aiPrzyszloscDzis.png"
+    "image": "images/aiPrzyszloscDzis.webp"
   },
   {
     "title": "Microsoft Copilot dla Programistów",
-    "image": "images/githubCopaliot.png"
+    "image": "images/githubCopaliot.webp"
   },
   {
     "title": "Mobile application testing - Android",
-    "image": "images/mobileTestingAndroid.png"
+    "image": "images/mobileTestingAndroid.webp"
   },
   {
     "title": "AI Toolbox - Securitum",
-    "image": "images/ai_toolbox.png"
+    "image": "images/ai_toolbox.webp"
   },
   {
     "title": "AI National Skills",
-    "image": "images/certificateai_fc.png"
+    "image": "images/certificateai_fc.webp"
   },
   {
     "title": "Automation Maestro",
-    "image": "images/automationMaestro.png"
+    "image": "images/automationMaestro.webp"
   },
   {
     "title": "Certified Tester AI Testing",
-    "image": "images/CCTAI.png"
+    "image": "images/CCTAI.webp"
   },
   {
     "title": "Web Developer - backend and frontend",
-    "image": "images/devstock5.png"
+    "image": "images/devstock5.webp"
   },
   {
     "title": "Effective use of AI in testing",
-    "image": "images/AIinTesting.png"
+    "image": "images/AIinTesting.webp"
   },
   {
     "title": "Frontend Web Developer",
-    "image": "images/devstock4.png"
+    "image": "images/devstock4.webp"
   },
   {
     "title": "Java for testers",
-    "image": "images/javaForTestersEN.jpg"
+    "image": "images/javaForTestersEN.webp"
   },
   {
     "title": "Kubernetes: wdraźanie aplikacji i usług oraz monitoring",
-    "image": "images/kubernetesAppMon.jpg"
+    "image": "images/kubernetesAppMon.webp"
   },
   {
     "title": "Cucumber for REST API test",
-    "image": "images/cucumberEN.jpeg"
+    "image": "images/cucumberEN.webp"
   },
   {
     "title": "Web Developer: Advanced Java Script, React.js",
-    "image": "images/devstock2.png"
+    "image": "images/devstock2.webp"
   },
   {
     "title": "Test Debugging Academy",
-    "image": "images/tdaEN.jpeg"
+    "image": "images/tdaEN.webp"
   },
   {
     "title": "Web Developer: HTML, CSS, Java Script",
-    "image": "images/devstock1.png"
+    "image": "images/devstock1.webp"
   },
   {
     "title": "Backend Testing Academy",
-    "image": "images/stb2EN.jpeg"
+    "image": "images/stb2EN.webp"
   },
   {
     "title": "Podstawy sztucznej inteligencji",
-    "image": "images/podstawyAI.jpeg"
+    "image": "images/podstawyAI.webp"
   },
   {
     "title": "ISTQB Certified Tester",
-    "image": "images/istqb.jpeg"
+    "image": "images/istqb.webp"
   },
   {
     "title": "QA: Bezpieczeństwo w testach",
-    "image": "images/bezpieczenstwo_w_testach.jpg"
+    "image": "images/bezpieczenstwo_w_testach.webp"
   },
   {
     "title": "HDI analityk centrum wsparcia",
-    "image": "images/analityk.jpg"
+    "image": "images/analityk.webp"
   },
   {
     "title": "Budowa katalogu usług",
-    "image": "images/katalog_uslug.jpg"
+    "image": "images/katalog_uslug.webp"
   },
   {
     "title": "Administration of Linux OS",
-    "image": "images/administration_Linux.jpg"
+    "image": "images/administration_Linux.webp"
   },
   {
     "title": "CCNA: Introduction to Networks",
-    "image": "images/Cisco_certificate_1.jpg"
+    "image": "images/Cisco_certificate_1.webp"
   },
   {
     "title": "CCNA: Routing and Switching Essentials",
-    "image": "images/Cisco_certificate_2.jpg"
+    "image": "images/Cisco_certificate_2.webp"
   },
   {
     "title": "CCNA: Scaling Networks",
-    "image": "images/Cisco_certificate_3.jpg"
+    "image": "images/Cisco_certificate_3.webp"
   },
   {
     "title": "CCNA: Connecting Networks",
-    "image": "images/Cisco_certificate_4.jpg"
+    "image": "images/Cisco_certificate_4.webp"
   }
 ]
